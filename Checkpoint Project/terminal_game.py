@@ -80,10 +80,11 @@ if pilihan_pertama == 1:
 elif pilihan_pertama == 2:
     ketik_cerita("Seorang tamu misterius datang memakai jas hitam.")
     time.sleep(1.5)
-    ketik_cerita("Ia berkata...,")
+    ketik_cerita("Ia berkata...")
     time.sleep(1.5)
     ketik_cerita("Saya sudah memesan kamar 313.")
-    time.sleep("Kamu tahu kamar itu seharusnya kosong.")
+    time.sleep(1.5)
+    ketik_cerita("Kamu tahu kamar itu seharusnya kosong.")
     ketik_cerita('''Choice:
 1. Berikan kuncinya.
 2. Tolak permintaannya.''')
